@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOUNDSCAPE - Ambient Sound Mixer</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>SOUNDSCAPE</h1>
+        <p class="subtitle">Ambient Sound Mixer</p>
+      </header>
+
+      <canvas id="visualizer"></canvas>
+
+      <section id="sound-grid">
+        <div class="sound-card" data-sound="rain">
+          <h3>🌧 Rain</h3>
+          <div class="controls">
+            <label class="volume-row">
+              <span>Vol</span>
+              <input type="range" class="volume-slider" min="0" max="1" step="0.01" value="0.5" />
+            </label>
+            <button class="toggle-btn">Play</button>
+          </div>
+        </div>
+        <div class="sound-card" data-sound="forest">
+          <h3>🌲 Forest</h3>
+          <div class="controls">
+            <label class="volume-row">
+              <span>Vol</span>
+              <input type="range" class="volume-slider" min="0" max="1" step="0.01" value="0.5" />
+            </label>
+            <button class="toggle-btn">Play</button>
+          </div>
+        </div>
+        <div class="sound-card" data-sound="ocean">
+          <h3>🌊 Ocean</h3>
+          <div class="controls">
+            <label class="volume-row">
+              <span>Vol</span>
+              <input type="range" class="volume-slider" min="0" max="1" step="0.01" value="0.5" />
+            </label>
+            <button class="toggle-btn">Play</button>
+          </div>
+        </div>
+        <div class="sound-card" data-sound="wind">
+          <h3>💨 Wind</h3>
+          <div class="controls">
+            <label class="volume-row">
+              <span>Vol</span>
+              <input type="range" class="volume-slider" min="0" max="1" step="0.01" value="0.5" />
+            </label>
+            <button class="toggle-btn">Play</button>
+          </div>
+        </div>
+        <div class="sound-card" data-sound="fire">
+          <h3>🔥 Fire</h3>
+          <div class="controls">
+            <label class="volume-row">
+              <span>Vol</span>
+              <input type="range" class="volume-slider" min="0" max="1" step="0.01" value="0.5" />
+            </label>
+            <button class="toggle-btn">Play</button>
+          </div>
+        </div>
+        <div class="sound-card" data-sound="cafe">
+          <h3>☕ Cafe</h3>
+          <div class="controls">
+            <label class="volume-row">
+              <span>Vol</span>
+              <input type="range" class="volume-slider" min="0" max="1" step="0.01" value="0.5" />
+            </label>
+            <button class="toggle-btn">Play</button>
+          </div>
+        </div>
+        <div class="sound-card" data-sound="birds">
+          <h3>🐦 Birds</h3>
+          <div class="controls">
+            <label class="volume-row">
+              <span>Vol</span>
+              <input type="range" class="volume-slider" min="0" max="1" step="0.01" value="0.5" />
+            </label>
+            <button class="toggle-btn">Play</button>
+          </div>
+        </div>
+        <div class="sound-card" data-sound="thunder">
+          <h3>⛈ Thunder</h3>
+          <div class="controls">
+            <label class="volume-row">
+              <span>Vol</span>
+              <input type="range" class="volume-slider" min="0" max="1" step="0.01" value="0.5" />
+            </label>
+            <button class="toggle-btn">Play</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="presets">
+        <button id="save-preset">💾 Save Preset</button>
+        <button id="load-preset">📂 Load Preset</button>
+      </section>
+
+      <p class="instructions">
+        Click <strong>Play</strong> to start a sound. Adjust volume with sliders. Mix and match to create your perfect soundscape. Move your mouse over the visualizer to subtly affect the mix.
+      </p>
+
+      <div id="fps-counter">FPS: --</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
